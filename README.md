@@ -77,25 +77,6 @@ Key findings:
 
 These results come from a single run with a single seed and only 375 test positives, so small differences should not be treated as conclusive (see [Limitations](#limitations)).
 
-## Repository structure
-
-```
-.
-├── data/raw/                  # put the two CSV files here (not tracked)
-├── docs/
-│   └── aps_preprocessing_presentation.pptx   # 10-slide project summary
-├── notebooks/
-│   └── 01_data_exploration.ipynb             # exploratory data analysis only
-├── results/                   # comparison.csv is written here
-├── src/
-│   ├── config.py              # paths, costs, CV folds, models
-│   ├── data_loader.py         # reads the train and test files
-│   ├── transformers.py        # custom steps: drop high-missing, log1p, histogram features
-│   ├── pipelines.py           # the six techniques and the models
-│   └── evaluation.py          # cost metric, threshold search, metrics
-├── run_experiments.py         # runs all technique × model experiments
-└── requirements.txt
-```
 
 ## Getting started
 
